@@ -21,7 +21,10 @@ python scripts/run_revision_experiments.py --only D --tag D_lone_r0 --out runs/s
 python scripts/run_revision_experiments.py --out runs/revision --cache runs/cache --workers 2
 python scripts/paired_pulses.py --out runs/expR_pulses.npz --workers 2
 python scripts/member_readout.py --out runs/expU_members_replicas.json --workers 2
+python scripts/run_supplementary_controls.py --out runs/supplementary_controls
 ```
+
+Archived summary outputs for the 87 supplementary control runs (matched-scale arenas, damped tethers, k-member subsets, time-step convergence, smooth turning, topological $k=7$ interactions and spatial speed gradients) are included in `results/supplementary_controls_results.json`.
 
 ## Check and redraw archived results
 

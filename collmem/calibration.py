@@ -1,5 +1,5 @@
 """
-collmem.calibration -- checks on the memory-capacity estimator added in revision.
+collmem.calibration -- checks on the memory-capacity estimator for memory-capacity estimation.
 
 * `profile_many`: the estimator of collmem.capacity.memory_profile (same folds, gaps,
   standardization, per-target ridge penalty by generalized cross-validation) for many

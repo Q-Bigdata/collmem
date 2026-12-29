@@ -2,10 +2,10 @@
 Check that the re-run of experiments A-H with the extended simulator reproduces the
 originally reported whole-group results.
 
-    python scripts/check_regression.py ORIGINAL_DATA_DIR REVISED_DATA_DIR
+    python scripts/check_regression.py BASELINE_DATA_DIR ARCHIVE_DATA_DIR
 
 For every run, compares MC_mem_summary of the original JSON with all_MC_mem_summary of
-the revised JSON (whole-group observables, same seeds and pipeline).
+the archived JSON (whole-group observables, same seeds and pipeline).
 """
 import json
 import os

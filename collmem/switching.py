@@ -1,7 +1,7 @@
 """
 collmem.switching -- does a change of collective state remove what the configuration holds?
 
-Event-level test added in revision.  For each run, out-of-fold predictions of u(n-k)
+Event-level transition test.  For each run, out-of-fold predictions of u(n-k)
 from the observables at n come from the usual blocked-cross-validated readout.  Each
 pair (encoding time n-k, readout time n) is classed by the sustained segments
 (canonical state held >= `dwell` samples; collmem.runner2.sustained_segments) that

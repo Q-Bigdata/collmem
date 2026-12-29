@@ -1,5 +1,5 @@
 """
-collmem.simx -- extended simulator used for the revised analyses.
+collmem.simx -- extended simulator for confinement, alternative-rule and gradient analyses.
 
 The dynamics are those of collmem.sim.simulate, line for line, with options that are
 off by default.  With default options the trajectory is bit-for-bit identical to

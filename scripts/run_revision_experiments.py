@@ -1,6 +1,6 @@
 """
 Re-run experiments A-H with the extended simulator (largest-cluster observables beside
-whole-group observables) and run the experiments added in revision (I-T).
+whole-group observables) and run the extended control experiments (I-T).
 
     python scripts/run_revision_experiments.py --workers 2 [--only A I J ...] [--cache DIR]
 

@@ -1,7 +1,7 @@
 """
 collmem.runner2 -- run one condition with the extended simulator (collmem.simx) and
 estimate memory capacity from both the whole-group observables ("all") and the
-observables of the largest connected cluster ("lc", used in the revised paper).
+observables of the largest connected cluster ("lc", used in the main analysis).
 
 With default options the whole-group results equal those of collmem.runner exactly.
 """
