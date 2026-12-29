@@ -37,6 +37,6 @@ python scripts/render_figures.py --data path/to/archive-data --out figures
 
 The pre-cap cue adds an input-dependent bias to the desired heading's x component before normalization. The post-cap cue adds the bias to the updated heading's x component after the turning limit and then normalizes. The angular response depends on the current heading.
 
-## Access
+## License
 
-The repository contains the simulation and analysis source and usage instructions. For reuse permissions beyond GitHub's Terms of Service, contact the rights holders.
+The simulation and analysis software is available under the [MIT License](LICENSE).
