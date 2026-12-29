@@ -693,7 +693,7 @@ def draw_fig3(book):
     ax.errorbar(x, d["T_s"], yerr=[d["T_s"] - d["T_lo"], d["T_hi"] - d["T_s"]],
                 color=COL2["mill"], fmt="o-", ms=3.5, lw=1.0, capsize=2, label="Oscillation period $T$")
     ax.errorbar(x, d["tau_d_s"], yerr=[d["tau_d_s"] - d["tau_d_lo"], d["tau_d_hi"] - d["tau_d_s"]],
-                color=COL2["swarm"], fmt="s-", ms=3.2, lw=1.0, capsize=2, label="Decay time $\tau_d$")
+                color=COL2["swarm"], fmt="s-", ms=3.2, lw=1.0, capsize=2, label=r"Decay time $\tau_d$")
     ax.plot(x, d["decoded_tau_mem_s"], "^-", color=COL2["polar10"], ms=3.5, lw=1.0, label="Decoded memory time")
     ax.plot(x, d["full_turn_period_s"], "--", color="#666666", lw=0.9, label=r"Full turn ($360^\circ/\omega_{\max}$)")
     ax.set_xlabel(r"Turning limit ($^\circ\,\mathrm{s}^{-1}$)")
